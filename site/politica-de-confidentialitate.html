@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ro" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politica de confidențialitate | YCE Concept</title>
+  <meta name="description" content="Cum prelucrează YCE Concept datele personale transmise prin site și prin formularul de contact.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="assets/img/favicon-64.png" type="image/png" sizes="64x64">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+
+  <script>
+    /* Aplicăm tema salvată înainte de randare, ca să nu apară un fulger alb/negru la încărcare. */
+    (function () {
+      try {
+        var saved = localStorage.getItem('yce-theme');
+        if (saved === 'light' || saved === 'night') {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (e) { /* localStorage indisponibil: rămâne tema implicită */ }
+    })();
+  </script>
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Mergi sus" tabindex="-1">
+    <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-up"/></svg>
+  </button>
+  <script defer src="assets/js/icons.js"></script>
+  <script defer src="assets/js/config.js"></script>
+  <script defer src="assets/js/modules/theme.js"></script>
+  <script defer src="assets/js/modules/nav.js"></script>
+  <script defer src="assets/js/modules/back-to-top.js"></script>
+  <script defer src="assets/js/modules/reveal.js"></script>
+  <script defer src="assets/js/modules/contact-form.js"></script>
+  <script defer src="assets/js/modules/phone-chooser.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Sări la conținut</a>
+
+  <!-- ============ ANTET ============ -->
+  <header class="site-header is-scrolled" data-header data-header-solid>
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="YCE Concept, pagina de start">
+        <picture>
+          <source type="image/avif" srcset="assets/img/logo-mark-120.avif 1x, assets/img/logo-mark-240.avif 2x">
+          <img class="brand__mark" src="assets/img/logo-mark-120.webp" srcset="assets/img/logo-mark-120.webp 1x, assets/img/logo-mark-240.webp 2x" width="139" height="120" alt="">
+        </picture>
+        <span class="brand__name">YCE <span>CONCEPT</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Principal" data-nav>
+        <ul class="site-nav__list">
+          <li><a href="index.html">Acasă</a></li>
+          <li><a href="servicii.html">Servicii</a></li>
+          <li><a href="portofoliu.html">Portofoliu</a></li>
+          <li><a href="autorizatii.html">Autorizații</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Activează tema night">
+          <svg class="icon icon--moon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-moon"/></svg>
+          <svg class="icon icon--sun" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-sun"/></svg>
+        </button>
+        <a class="btn btn--primary btn--sm" href="contact.html#formular">
+          Contactează-ne
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-up-right"/></svg>
+        </a>
+      </div>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-menu"/></svg>
+        <span class="visually-hidden">Deschide meniul</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ TITLU ============ -->
+    <section class="page-hero" aria-labelledby="privacy-title">
+      <div class="container">
+        <p class="eyebrow">Legal</p>
+        <h1 id="privacy-title">Politica de confidențialitate</h1>
+        <p class="legal__updated">Ultima actualizare: 13 decembrie 2026</p>
+      </div>
+    </section>
+
+    <!-- ============ TEXT ============ -->
+    <section class="legal" aria-label="Text politică de confidențialitate">
+      <div class="container legal__content">
+        <h2>1. Operatorul datelor</h2>
+        <p>Datele personale sunt prelucrate de <strong>YCE E &amp; A CONCEPT SRL</strong>, cu sediul în <strong>Calea Urseni 104</strong>, Timișoara, județul Timiș, România, CUI <strong>45577549</strong>, înregistrată la Registrul Comerțului sub nr. <strong>J2022000443359</strong> (denumită în continuare „YCE Concept”).</p>
+        <p>Pentru întrebări legate de datele tale personale ne poți scrie la <a href="mailto:office@yce-concept.ro">office@yce-concept.ro</a> sau la telefon <a href="tel:+40720781667">0720 781 667</a>.</p>
+
+        <h2>2. Ce date colectăm</h2>
+        <p>Site-ul nostru nu solicită date personale pentru navigare. Datele pe care le prelucrăm sunt cele pe care le transmiți voluntar prin formularul de contact:</p>
+        <ul>
+          <li>numele și prenumele;</li>
+          <li>adresa de e-mail;</li>
+          <li>numărul de telefon, dacă îl completezi;</li>
+          <li>serviciul solicitat și conținutul mesajului tău.</li>
+        </ul>
+
+        <h2>3. Scopul și temeiul prelucrării</h2>
+        <p>Prelucrăm datele pentru a-ți răspunde la solicitare și pentru a-ți pregăti o ofertă. Temeiul este consimțământul tău, exprimat prin bifarea casetei din formular (art. 6 alin. (1) lit. a) din Regulamentul (UE) 2016/679, GDPR). Dacă solicitarea ta duce la un contract, prelucrarea se poate baza și pe măsurile precontractuale (art. 6 alin. (1) lit. b) GDPR).</p>
+
+        <h2>4. Cui transmitem datele</h2>
+        <p>Nu vindem și nu închiriem datele tale. Pentru a funcționa, formularul de contact trimite mesajul către serviciul de e-mail <strong>EmailJS</strong>, care îl livrează echipei noastre. Serviciul este folosit ca împuternicit al nostru și prelucrează datele conform propriei politici de confidențialitate. Găzduirea site-ului este asigurată de furnizorul nostru de hosting (cPanel), care poate păstra înregistrări tehnice standard ale accesului la pagini.</p>
+
+        <h2>5. Cât timp păstrăm datele</h2>
+        <p>Păstrăm mesajele primite cel mult 12 luni de la ultimul contact, dacă nu ai încheiat un contract cu noi. Pentru datele din contract se aplică termenele legale de arhivare.</p>
+
+        <h2>6. Cookie-uri și stocare locală</h2>
+        <p>Nu folosim cookie-uri de analiză, de publicitate sau de urmărire. Singura informație salvată în browserul tău este preferința de temă (luminoasă sau întunecată), în memoria locală a browserului. Această preferință nu este trimisă către noi și poate fi ștearsă oricând din setările browserului.</p>
+
+        <h2>7. Drepturile tale</h2>
+        <p>Conform GDPR, ai dreptul:</p>
+        <ul>
+          <li>de acces la datele tale personale;</li>
+          <li>la rectificarea datelor inexacte;</li>
+          <li>la ștergere („dreptul de a fi uitat”), în condițiile legii;</li>
+          <li>la restricționarea prelucrării sau la opoziție;</li>
+          <li>la portabilitatea datelor;</li>
+          <li>de a retrage consimțământul oricând, fără a afecta prelucrările făcute anterior.</li>
+        </ul>
+        <p>Pentru a-ți exercita drepturile, scrie-ne la <a href="mailto:office@yce-concept.ro">office@yce-concept.ro</a>. Ai și dreptul de a depune o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP), <a href="https://www.dataprotection.ro">dataprotection.ro</a>.</p>
+
+        <h2>8. Securitatea datelor</h2>
+        <p>Transmiterea formularului se face prin conexiune criptată (HTTPS). Accesul la mesaje este limitat la persoanele din echipa noastră care au nevoie de ele pentru a răspunde solicitării tale.</p>
+
+        <h2>9. Modificări</h2>
+        <p>Putem actualiza această politică atunci când se schimbă modul în care prelucrăm datele. Versiunea valabilă este cea publicată pe această pagină, cu data ultimei actualizări afișată mai sus.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ SUBSOL ============ -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <a class="brand" href="index.html" aria-label="YCE Concept, pagina de start">
+        <picture>
+          <source type="image/avif" srcset="assets/img/logo-mark-120.avif 1x, assets/img/logo-mark-240.avif 2x">
+          <img class="brand__mark" src="assets/img/logo-mark-120.webp" srcset="assets/img/logo-mark-120.webp 1x, assets/img/logo-mark-240.webp 2x" width="139" height="120" alt="">
+        </picture>
+        <span class="brand__name">YCE <span>CONCEPT</span></span>
+      </a>
+
+      <ul class="contact-list">
+        <li>
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-phone"/></svg>
+          <a href="tel:+40720781667">0720 781 667</a>
+        </li>
+        <li>
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-mail"/></svg>
+          <a class="stretched-link" href="mailto:office@yce-concept.ro">office@yce-concept.ro</a>
+        </li>
+        <li>
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-pin"/></svg>
+          <a class="stretched-link" href="https://maps.app.goo.gl/u7gypx7k59neQYYB7" target="_blank" rel="noopener">Timișoara, România</a>
+        </li>
+      </ul>
+
+    </div>
+
+    <div class="container">
+      <p class="site-footer__copy">© 2026 YCE Concept. Toate drepturile rezervate.</p>
+    </div>
+  </footer>
+</body>
+</html>

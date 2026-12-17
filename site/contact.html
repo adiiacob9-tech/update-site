@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ro" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | YCE Concept</title>
+  <meta name="description" content="Contactează echipa YCE Concept pentru proiectare, execuție sau mentenanță a instalațiilor. Solicită o ofertă personalizată.">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="assets/img/favicon-64.png" type="image/png" sizes="64x64">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+
+  <script>
+    /* Aplicăm tema salvată înainte de randare, ca să nu apară un fulger alb/negru la încărcare. */
+    (function () {
+      try {
+        var saved = localStorage.getItem('yce-theme');
+        if (saved === 'light' || saved === 'night') {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (e) { /* localStorage indisponibil: rămâne tema implicită */ }
+    })();
+  </script>
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Mergi sus" tabindex="-1">
+    <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-up"/></svg>
+  </button>
+  <script defer src="assets/js/icons.js"></script>
+  <script defer src="assets/js/config.js"></script>
+  <script defer src="assets/js/modules/theme.js"></script>
+  <script defer src="assets/js/modules/nav.js"></script>
+  <script defer src="assets/js/modules/back-to-top.js"></script>
+  <script defer src="assets/js/modules/reveal.js"></script>
+  <script defer src="assets/js/modules/contact-form.js"></script>
+  <script defer src="assets/js/modules/phone-chooser.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Sări la conținut</a>
+
+  <!-- ============ ANTET ============ -->
+  <header class="site-header is-scrolled" data-header data-header-solid>
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="YCE Concept, pagina de start">
+        <picture>
+          <source type="image/avif" srcset="assets/img/logo-mark-120.avif 1x, assets/img/logo-mark-240.avif 2x">
+          <img class="brand__mark" src="assets/img/logo-mark-120.webp" srcset="assets/img/logo-mark-120.webp 1x, assets/img/logo-mark-240.webp 2x" width="139" height="120" alt="">
+        </picture>
+        <span class="brand__name">YCE <span>CONCEPT</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Principal" data-nav>
+        <ul class="site-nav__list">
+          <li><a href="index.html">Acasă</a></li>
+          <li><a href="servicii.html">Servicii</a></li>
+          <li><a href="portofoliu.html">Portofoliu</a></li>
+          <li><a href="autorizatii.html">Autorizații</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Activează tema night">
+          <svg class="icon icon--moon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-moon"/></svg>
+          <svg class="icon icon--sun" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-sun"/></svg>
+        </button>
+        <a class="btn btn--primary btn--sm" href="contact.html#formular">
+          Contactează-ne
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-up-right"/></svg>
+        </a>
+      </div>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-menu"/></svg>
+        <span class="visually-hidden">Deschide meniul</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ TITLU ============ -->
+    <section class="page-hero" aria-labelledby="contact-title">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h1 id="contact-title">Discută cu echipa noastră</h1>
+        <p>Spune-ne despre proiectul tău, iar specialiștii noștri revin cu o ofertă personalizată pentru proiectare, execuție sau mentenanță.</p>
+      </div>
+    </section>
+
+    <!-- ============ DATE ȘI FORMULAR ============ -->
+    <section class="section" aria-label="Date de contact și formular">
+      <div class="container contact-layout">
+        <div class="contact-details">
+          <article class="card">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-phone"/></svg></span>
+            <div>
+              <h2>Telefon</h2>
+              <p><a href="tel:+40720781667">0720 781 667</a></p>
+            </div>
+          </article>
+          <article class="card">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-mail"/></svg></span>
+            <div>
+              <h2>E-mail</h2>
+              <p><a class="stretched-link" href="mailto:office@yce-concept.ro">office@yce-concept.ro</a></p>
+            </div>
+          </article>
+          <article class="card">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-pin"/></svg></span>
+            <div>
+              <h2>Adresă</h2>
+              <p><a class="stretched-link" href="https://maps.app.goo.gl/u7gypx7k59neQYYB7" target="_blank" rel="noopener">Timișoara, str. Calea Urseni nr. 104<br>Județul Timiș, 300703</a></p>
+            </div>
+          </article>
+          <article class="card">
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-calendar"/></svg></span>
+            <div>
+              <h2>Program</h2>
+              <p>Luni – Vineri: 8:00 – 18:00<br>Sâmbătă și duminică: închis</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="form-card" id="formular">
+          <h2 class="section-title">Solicită o ofertă</h2>
+          <form class="form" data-contact-form novalidate>
+            <div class="form__field">
+              <label for="name">Nume și prenume <span aria-hidden="true">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+
+            <div class="form__row">
+              <div class="form__field">
+                <label for="email">E-mail <span aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" pattern="[^\s@]+@[^\s@]+\.[^\s@]{2,}" required>
+              </div>
+              <div class="form__field">
+                <label for="phone">Telefon <span aria-hidden="true">*</span></label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+              </div>
+            </div>
+
+            <div class="form__field">
+              <label for="message">Mesajul tău <span aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+
+            <label class="form__consent">
+              <input type="checkbox" name="consent" required>
+              <span>Am citit și sunt de acord cu <a href="politica-de-confidentialitate.html">Politica de confidențialitate</a>, inclusiv prelucrarea datelor mele pentru a primi răspuns. <span aria-hidden="true">*</span></span>
+            </label>
+
+            <!-- Câmp ascuns pentru roboți: un om nu îl completează. -->
+            <div class="form__trap" aria-hidden="true">
+              <label for="website">Site web</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="form__actions">
+              <button class="btn btn--primary" type="submit">
+                Trimite mesajul
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg>
+              </button>
+              <p class="form__status" data-form-status role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ SUBSOL ============ -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <a class="brand" href="index.html" aria-label="YCE Concept, pagina de start">
+        <picture>
+          <source type="image/avif" srcset="assets/img/logo-mark-120.avif 1x, assets/img/logo-mark-240.avif 2x">
+          <img class="brand__mark" src="assets/img/logo-mark-120.webp" srcset="assets/img/logo-mark-120.webp 1x, assets/img/logo-mark-240.webp 2x" width="139" height="120" alt="">
+        </picture>
+        <span class="brand__name">YCE <span>CONCEPT</span></span>
+      </a>
+
+      <ul class="contact-list">
+        <li>
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-phone"/></svg>
+          <a href="tel:+40720781667">0720 781 667</a>
+        </li>
+        <li>
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-mail"/></svg>
+          <a class="stretched-link" href="mailto:office@yce-concept.ro">office@yce-concept.ro</a>
+        </li>
+        <li>
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-pin"/></svg>
+          <a class="stretched-link" href="https://maps.app.goo.gl/u7gypx7k59neQYYB7" target="_blank" rel="noopener">Timișoara, România</a>
+        </li>
+      </ul>
+
+    </div>
+
+    <div class="container">
+      <p class="site-footer__copy">© 2026 YCE Concept. Toate drepturile rezervate.</p>
+    </div>
+  </footer>
+</body>
+</html>

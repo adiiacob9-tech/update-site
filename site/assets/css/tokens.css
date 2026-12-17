@@ -1,0 +1,80 @@
+/* Tokenuri de design. Tema "light" este implicită; tema "night" se activează cu data-theme="night" pe <html>. */
+
+:root {
+  color-scheme: light;
+
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* Font pentru wordmark-ul YCE CONCEPT (Montserrat, self-hosted) */
+  --font-brand: "Montserrat", "Century Gothic", "Avenir Next", Arial, sans-serif;
+
+  /* Culori – light */
+  --color-bg: #f4f7fb;
+  --color-surface: #ffffff;
+  --color-surface-alt: #e9eff6;
+  --color-text: #0b1b33;
+  --color-text-muted: #4a5b72;
+  --color-border: #d5dfeb;
+  --color-navy: #0c2340;
+  --color-accent: #ffc20e;
+  --color-accent-hover: #f2b400;
+  --color-link-hover: #1565c0;
+  --color-on-accent: #0c2340;
+  --color-icon: #c48a00;
+  --color-focus: #1f78c8;
+  --color-logo-ink: #0c2340;
+  --color-header-bg: rgb(255 255 255 / 0.82);
+  --color-header-clear: rgb(255 255 255 / 0.04);
+  --color-placeholder: linear-gradient(135deg, #dce6f1 0%, #bccde0 100%);
+  --gradient-hero: linear-gradient(180deg, #ffffff 0%, #e8eff7 100%);
+  --color-hero-scrim: rgb(244 247 251 / 0.78);
+
+  --shadow-card: 0 10px 30px rgb(12 35 64 / 0.08);
+  --shadow-hero: 0 24px 60px rgb(12 35 64 / 0.22);
+
+  /* Scară de spațiere */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+
+  --section-y: clamp(3.5rem, 8vw, 6.5rem);
+  --gutter: 1.5rem;
+  --container-max: 1200px;
+  --header-h: 76px;
+
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+[data-theme="night"] {
+  color-scheme: dark;
+
+  --color-bg: #071a31;
+  --color-surface: #0e2440;
+  --color-surface-alt: #0a1f38;
+  --color-text: #eef4ff;
+  --color-text-muted: #a9bbd1;
+  --color-border: #1f3b5e;
+  --color-accent: #ffc41a;
+  --color-accent-hover: #ffd24d;
+  --color-link-hover: #7fb8ff;
+  --color-on-accent: #0a1a2e;
+  --color-icon: #ffc41a;
+  --color-focus: #6fb8ff;
+  --color-logo-ink: #dbe7f7;
+  --color-header-bg: rgb(7 26 49 / 0.82);
+  --color-header-clear: rgb(7 26 49 / 0.04);
+  --color-placeholder: linear-gradient(135deg, #17324f 0%, #0c2038 100%);
+  --gradient-hero: linear-gradient(180deg, #0a2140 0%, #071a31 100%);
+  --color-hero-scrim: rgb(7 26 49 / 0.8);
+
+  --shadow-card: 0 12px 32px rgb(0 0 0 / 0.35);
+  --shadow-hero: 0 24px 60px rgb(0 0 0 / 0.5);
+}

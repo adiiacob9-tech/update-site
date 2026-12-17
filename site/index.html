@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="ro" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YCE Concept | Proiectare, execuție și mentenanță a instalațiilor</title>
+  <meta name="description" content="YCE Concept oferă servicii integrate de proiectare, execuție și mentenanță a instalațiilor electrice, termice, sanitare și a sistemelor de detecție și semnalizare incendiu.">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="assets/img/favicon-64.png" type="image/png" sizes="64x64">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+
+  <script>
+    /* Aplicăm tema salvată înainte de randare, ca să nu apară un fulger alb/negru la încărcare. */
+    (function () {
+      try {
+        var saved = localStorage.getItem('yce-theme');
+        if (saved === 'light' || saved === 'night') {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (e) { /* localStorage indisponibil: rămâne tema implicită */ }
+    })();
+  </script>
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Mergi sus" tabindex="-1">
+    <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-up"/></svg>
+  </button>
+  <script defer src="assets/js/icons.js"></script>
+  <script defer src="assets/js/config.js"></script>
+  <script defer src="assets/js/modules/theme.js"></script>
+  <script defer src="assets/js/modules/nav.js"></script>
+  <script defer src="assets/js/modules/back-to-top.js"></script>
+  <script defer src="assets/js/modules/reveal.js"></script>
+  <script defer src="assets/js/modules/contact-form.js"></script>
+  <script defer src="assets/js/modules/phone-chooser.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body id="top" class="page-home">
+  <a class="skip-link" href="#main">Sări la conținut</a>
+
+  <!-- ============ ANTET ============ -->
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="YCE Concept, pagina de start">
+        <picture>
+          <source type="image/avif" srcset="assets/img/logo-mark-120.avif 1x, assets/img/logo-mark-240.avif 2x">
+          <img class="brand__mark" src="assets/img/logo-mark-120.webp" srcset="assets/img/logo-mark-120.webp 1x, assets/img/logo-mark-240.webp 2x" width="139" height="120" alt="">
+        </picture>
+        <span class="brand__name">YCE <span>CONCEPT</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Principal" data-nav>
+        <ul class="site-nav__list">
+          <li><a href="#top" aria-current="page">Acasă</a></li>
+          <li><a href="servicii.html">Servicii</a></li>
+          <li><a href="portofoliu.html">Portofoliu</a></li>
+          <li><a href="autorizatii.html">Autorizații</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Activează tema night">
+          <svg class="icon icon--moon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-moon"/></svg>
+          <svg class="icon icon--sun" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-sun"/></svg>
+        </button>
+        <a class="btn btn--primary btn--sm" href="contact.html#formular">
+          Contactează-ne
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-up-right"/></svg>
+        </a>
+      </div>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-menu"/></svg>
+        <span class="visually-hidden">Deschide meniul</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <figure class="hero__media" data-reveal>
+          <picture class="theme-light">
+            <source type="image/avif" srcset="assets/img/light/hero-banner-800.avif 800w, assets/img/light/hero-banner-1400.avif 1400w" sizes="(min-width: 960px) 55vw, 100vw">
+            <source type="image/webp" srcset="assets/img/light/hero-banner-800.webp 800w, assets/img/light/hero-banner-1400.webp 1400w" sizes="(min-width: 960px) 55vw, 100vw">
+            <img src="assets/img/light/hero-banner-1400.webp" width="1400" height="700" fetchpriority="high"
+                 alt="Logo YCE Concept: casă stilizată cu flacără, picături de apă și fulger, pe fundal tehnic albastru">
+          </picture>
+          <picture class="theme-night">
+            <source type="image/avif" srcset="assets/img/night/hero-banner-800.avif 800w, assets/img/night/hero-banner-1400.avif 1400w" sizes="(min-width: 960px) 55vw, 100vw">
+            <source type="image/webp" srcset="assets/img/night/hero-banner-800.webp 800w, assets/img/night/hero-banner-1400.webp 1400w" sizes="(min-width: 960px) 55vw, 100vw">
+            <img src="assets/img/night/hero-banner-1400.webp" width="1400" height="700" loading="lazy"
+                 alt="Logo YCE Concept: casă stilizată cu flacără, picături de apă și fulger, pe fundal tehnic albastru">
+          </picture>
+          <div class="hero__content">
+            <p class="eyebrow">Proiectare / Execuție / Mentenanță</p>
+            <h1 class="hero__title" id="hero-title">Integrate pentru construcții moderne</h1>
+            <p class="hero__lead">Instalații electrice, termice, sanitare și sisteme de detecție și semnalizare incendiu</p>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ DESPRE COMPANIE ============ -->
+    <section class="section" id="despre" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <div class="about__media" data-reveal>
+          <!-- Fotografie de înlocuit: <img class="media-fill" src="..." alt="..."> -->
+          <div class="media-placeholder" role="img" aria-label="Loc rezervat pentru fotografia clădirii comerciale">
+            <span class="media-placeholder__label">Fotografie: clădire comercială (de înlocuit)</span>
+          </div>
+        </div>
+
+        <div data-reveal>
+          <p class="eyebrow">Despre companie</p>
+          <h2 class="about__title" id="about-title">Partenerul tău pentru soluții tehnice complete</h2>
+          <p class="about__text">
+            YCE Concept oferă servicii integrate de proiectare, execuție și mentenanță a instalațiilor, pentru proiecte rezidențiale, comerciale și industriale. Punem accent pe calitate, siguranță și conformitate, de la concept până la punerea în funcțiune.
+          </p>
+
+          <ul class="feature-list">
+            <li class="feature">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-shield"/></svg>
+              <span>Experiență și know-how</span>
+            </li>
+            <li class="feature">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-users"/></svg>
+              <span>Echipă autorizată</span>
+            </li>
+            <li class="feature">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-leaf"/></svg>
+              <span>Soluții eficiente și durabile</span>
+            </li>
+            <li class="feature">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-calendar"/></svg>
+              <span>Parteneriat pe termen lung</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICII ============ -->
+    <section class="section section--alt" id="servicii" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <p class="eyebrow">Serviciile noastre</p>
+          <h2 class="section-title" id="services-title">Soluții complete de la proiect la exploatare</h2>
+        </header>
+
+        <div class="card-grid card-grid--3">
+          <article class="card service-card" data-reveal>
+            <div class="service-card__media">
+              <picture class="theme-light">
+                <source type="image/avif" srcset="assets/img/light/service-proiectare-640.avif 640w, assets/img/light/service-proiectare-1200.avif 1200w" sizes="(min-width: 960px) 380px, (min-width: 720px) 33vw, 100vw">
+                <source type="image/webp" srcset="assets/img/light/service-proiectare-640.webp 640w, assets/img/light/service-proiectare-1200.webp 1200w" sizes="(min-width: 960px) 380px, (min-width: 720px) 33vw, 100vw">
+                <img src="assets/img/light/service-proiectare-640.webp" width="640" height="360" loading="lazy"
+                     alt="Planuri tehnice desfășurate pe o masă de lucru, alături de rigle și un model arhitectural">
+              </picture>
+              <picture class="theme-night">
+                <source type="image/avif" srcset="assets/img/night/service-proiectare-640.avif 640w, assets/img/night/service-proiectare-1200.avif 1200w" sizes="(min-width: 960px) 380px, (min-width: 720px) 33vw, 100vw">
+                <source type="image/webp" srcset="assets/img/night/service-proiectare-640.webp 640w, assets/img/night/service-proiectare-1200.webp 1200w" sizes="(min-width: 960px) 380px, (min-width: 720px) 33vw, 100vw">
+                <img src="assets/img/night/service-proiectare-640.webp" width="640" height="360" loading="lazy"
+                     alt="Planuri tehnice desfășurate pe o masă de lucru, alături de rigle și un model arhitectural">
+              </picture>
+            </div>
+            <div class="service-card__body">
+              <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="assets/icons/sprite.svg#icon-pencil"/></svg></span>
+              <h3>Proiectare</h3>
+              <p>Elaborăm documentații tehnice complete, conform normelor și cerințelor fiecărui proiect.</p>
+              <a class="link-arrow" href="servicii.html">Detalii servicii <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg></a>
+            </div>
+          </article>
+
+          <article class="card service-card" data-reveal>
+            <div class="service-card__media">
+              <picture class="theme-light">
+                <source type="image/avif" srcset="assets/img/light/service-executie-640.avif 640w, assets/img/light/service-executie-1200.avif 1200w" sizes="(min-width: 960px) 380px, (min-width: 720px) 33vw, 100vw">
+                <source type="image/webp" srcset="assets/img/light/service-executie-640.webp 640w, assets/img/light/service-executie-1200.webp 1200w" sizes="(min-width: 960px) 380px, (min-width: 720px) 33vw, 100vw">
+                <img src="assets/img/light/service-executie-640.webp" width="640" height="360" loading="lazy"
+                     alt="Tablou electric cu întrerupătoare automate și cabluri colorate">
+              </picture>
+              <picture class="theme-night">
+                <source type="image/avif" srcset="assets/img/night/service-executie-640.avif 640w, assets/img/night/service-executie-1200.avif 1200w" sizes="(min-width: 960px) 380px, (min-width: 720px) 33vw, 100vw">
+                <source type="image/webp" srcset="assets/img/night/service-executie-640.webp 640w, assets/img/night/service-executie-1200.webp 1200w" sizes="(min-width: 960px) 380px, (min-width: 720px) 33vw, 100vw">
+                <img src="assets/img/night/service-executie-640.webp" width="640" height="360" loading="lazy"
+                     alt="Tablou electric cu întrerupătoare automate și cabluri colorate">
+              </picture>
+            </div>
+            <div class="service-card__body">
+              <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="assets/icons/sprite.svg#icon-bolt"/></svg></span>
+              <h3>Execuție</h3>
+              <p>Implementăm instalațiile la standarde ridicate de calitate, cu echipe specializate și echipamente performante.</p>
+              <a class="link-arrow" href="servicii.html">Detalii servicii <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg></a>
+            </div>
+          </article>
+
+          <article class="card service-card" data-reveal>
+            <div class="service-card__media">
+              <picture class="theme-light">
+                <source type="image/avif" srcset="assets/img/light/service-mentenanta-640.avif 640w, assets/img/light/service-mentenanta-1200.avif 1200w" sizes="(min-width: 960px) 380px, (min-width: 720px) 33vw, 100vw">
+                <source type="image/webp" srcset="assets/img/light/service-mentenanta-640.webp 640w, assets/img/light/service-mentenanta-1200.webp 1200w" sizes="(min-width: 960px) 380px, (min-width: 720px) 33vw, 100vw">
+                <img src="assets/img/light/service-mentenanta-640.webp" width="640" height="360" loading="lazy"
+                     alt="Inginer în echipament de protecție, cu o tabletă, în fața unei hale industriale">
+              </picture>
+              <picture class="theme-night">
+                <source type="image/avif" srcset="assets/img/night/service-mentenanta-640.avif 640w, assets/img/night/service-mentenanta-1200.avif 1200w" sizes="(min-width: 960px) 380px, (min-width: 720px) 33vw, 100vw">
+                <source type="image/webp" srcset="assets/img/night/service-mentenanta-640.webp 640w, assets/img/night/service-mentenanta-1200.webp 1200w" sizes="(min-width: 960px) 380px, (min-width: 720px) 33vw, 100vw">
+                <img src="assets/img/night/service-mentenanta-640.webp" width="640" height="360" loading="lazy"
+                     alt="Inginer în echipament de protecție, cu o tabletă, în fața unei hale industriale">
+              </picture>
+            </div>
+            <div class="service-card__body">
+              <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="assets/icons/sprite.svg#icon-gear"/></svg></span>
+              <h3>Mentenanță</h3>
+              <p>Asigurăm verificarea, întreținerea și intervențiile necesare pentru funcționarea optimă și în siguranță a instalațiilor.</p>
+              <a class="link-arrow" href="servicii.html">Detalii servicii <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROIECTE REPREZENTATIVE ============ -->
+    <section class="section" id="portofoliu" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="projects-header section-header" data-reveal>
+          <div>
+            <p class="eyebrow">Proiecte reprezentative</p>
+            <h2 class="section-title" id="projects-title">Lucrări în sectoare diverse</h2>
+          </div>
+          <a class="projects-all" href="portofoliu.html">Vezi toate proiectele <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg></a>
+        </div>
+
+        <div class="card-grid card-grid--3">
+          <a class="card project-card" href="portofoliu.html" data-reveal>
+            <div class="project-card__media media-placeholder" role="img" aria-label="Loc rezervat pentru fotografia unui sector comercial">
+              <span class="media-placeholder__label">Fotografie de înlocuit</span>
+            </div>
+            <div class="project-card__overlay">
+              <span class="project-card__title">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-building"/></svg>
+                Sector comercial
+              </span>
+              <svg class="icon icon--arrow" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg>
+            </div>
+          </a>
+
+          <a class="card project-card" href="portofoliu.html" data-reveal>
+            <div class="project-card__media media-placeholder" role="img" aria-label="Loc rezervat pentru fotografia unui spațiu industrial">
+              <span class="media-placeholder__label">Fotografie de înlocuit</span>
+            </div>
+            <div class="project-card__overlay">
+              <span class="project-card__title">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-factory"/></svg>
+                Industrial
+              </span>
+              <svg class="icon icon--arrow" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg>
+            </div>
+          </a>
+
+          <a class="card project-card" href="portofoliu.html" data-reveal>
+            <div class="project-card__media media-placeholder" role="img" aria-label="Loc rezervat pentru fotografia unui ansamblu rezidențial">
+              <span class="media-placeholder__label">Fotografie de înlocuit</span>
+            </div>
+            <div class="project-card__overlay">
+              <span class="project-card__title">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-apartment"/></svg>
+                Rezidențial
+              </span>
+              <svg class="icon icon--arrow" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AUTORIZAȚII ============ -->    <section class="section section--alt" id="autorizatii" aria-labelledby="certs-title">
+      <div class="container certs__grid">
+        <div data-reveal>
+          <p class="eyebrow">Autorizații și certificări</p>
+          <h2 class="certs__title" id="certs-title">Competențe acreditate, lucrări în deplină siguranță</h2>
+          <p class="certs__text">Deținem autorizațiile și competențele necesare pentru proiectare, execuție și întreținere, în conformitate cu legislația în vigoare.</p>
+        </div>
+
+        <ul class="cert-list">
+          <li data-reveal>
+            <a class="card cert-card" href="autorizatii.html#auth-anre">
+              <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="assets/icons/sprite.svg#icon-bolt"/></svg></span>
+              <h3>Autorizații ANRE</h3>
+              <p>Proiectare și execuție instalații electrice.</p>
+            </a>
+          </li>
+          <li data-reveal>
+            <a class="card cert-card" href="autorizatii.html#auth-igsu">
+              <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="assets/icons/sprite.svg#icon-flame"/></svg></span>
+              <h3>Autorizații IGSU</h3>
+              <p>Sisteme de detecție și semnalizare incendiu.</p>
+            </a>
+          </li>
+          <li data-reveal>
+            <a class="card cert-card" href="autorizatii.html#auth-iso">
+              <span class="card__icon" aria-hidden="true"><svg class="icon"><use href="assets/icons/sprite.svg#icon-award"/></svg></span>
+              <h3>Certificări profesionale</h3>
+              <p>Competențe tehnice și standarde de calitate.</p>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="cta__bg" aria-hidden="true">
+        <picture>
+          <source type="image/avif" srcset="assets/img/shared/cta-banner-800.avif 800w, assets/img/shared/cta-banner-1400.avif 1400w" sizes="100vw">
+          <source type="image/webp" srcset="assets/img/shared/cta-banner-800.webp 800w, assets/img/shared/cta-banner-1400.webp 1400w" sizes="100vw">
+          <img src="assets/img/shared/cta-banner-1400.webp" width="1400" height="467" loading="lazy" alt="">
+        </picture>
+      </div>
+      <div class="container cta__inner">
+        <div class="cta__content" data-reveal>
+          <h2 class="cta__title" id="cta-title">Ai un proiect?</h2>
+          <p class="cta__text">Discută cu echipa noastră și solicită o ofertă personalizată pentru proiectul tău.</p>
+        </div>
+        <a class="btn btn--primary" href="contact.html#formular" data-reveal>
+          Contactează-ne
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-up-right"/></svg>
+        </a>
+        <a class="btn cta__call" href="tel:+40720781667" data-reveal>
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-phone"/></svg>
+          Sună acum
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ SUBSOL ============ -->
+  <footer class="site-footer" id="contact">
+    <div class="container site-footer__grid">
+      <a class="brand" href="#top" aria-label="YCE Concept, pagina de start">
+        <picture>
+          <source type="image/avif" srcset="assets/img/logo-mark-120.avif 1x, assets/img/logo-mark-240.avif 2x">
+          <img class="brand__mark" src="assets/img/logo-mark-120.webp" srcset="assets/img/logo-mark-120.webp 1x, assets/img/logo-mark-240.webp 2x" width="139" height="120" alt="">
+        </picture>
+        <span class="brand__name">YCE <span>CONCEPT</span></span>
+      </a>
+
+      <ul class="contact-list">
+        <li>
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-phone"/></svg>
+          <a href="tel:+40720781667">0720 781 667</a>
+        </li>
+        <li>
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-mail"/></svg>
+          <a class="stretched-link" href="mailto:office@yce-concept.ro">office@yce-concept.ro</a>
+        </li>
+        <li>
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-pin"/></svg>
+          <a class="stretched-link" href="https://maps.app.goo.gl/u7gypx7k59neQYYB7" target="_blank" rel="noopener">Timișoara, România</a>
+        </li>
+      </ul>
+
+    </div>
+
+    <div class="container">
+      <p class="site-footer__copy">© 2026 YCE Concept. Toate drepturile rezervate.</p>
+    </div>
+  </footer>
+</body>
+</html>

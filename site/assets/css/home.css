@@ -1,0 +1,771 @@
+/* Stiluri specifice paginii Acasă. */
+
+/* ---------- Hero ---------- */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  /* Spațiu sub antetul fix, care stă peste banner. */
+  padding-block: calc(var(--header-h) + clamp(1.5rem, 3vw, 2.5rem)) clamp(3rem, 7vw, 6rem);
+  background: var(--gradient-hero);
+}
+
+.hero__inner {
+  display: block;
+}
+
+/* Pe mobil, textul stă deasupra bannerului, în același card, iar bannerul
+   se afișează integral (fără decupare, ca să rămână vizibil logo-ul). */
+.hero__media {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-hero);
+  background: var(--color-hero-scrim);
+}
+
+.hero__media img {
+  width: 100%;
+  height: auto;
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: var(--space-4);
+  padding: clamp(1.5rem, 5vw, 2.5rem);
+  max-width: 100%;
+}
+
+.hero__title {
+  margin-block: var(--space-2) 0;
+  font-size: clamp(2rem, 6vw, 3rem);
+  font-weight: 800;
+}
+
+.hero__lead {
+  max-width: 40ch;
+  font-size: clamp(1rem, 1.6vw, 1.15rem);
+  color: var(--color-text-muted);
+}
+
+@media (min-width: 960px) {
+  /* Pe desktop, bannerul ocupă toată lățimea, de la marginea de sus. */
+  .hero {
+    padding: 0;
+  }
+
+  .hero__inner {
+    width: 100%;
+    margin-inline: 0;
+  }
+
+  .hero__media {
+    aspect-ratio: auto;
+    height: clamp(460px, 56vh, 580px);
+    border-radius: 0;
+    box-shadow: none;
+    isolation: isolate;
+  }
+
+  .hero__media picture {
+    position: absolute;
+    inset: 0;
+  }
+
+  .hero__media img {
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 18%;
+  }
+
+  /* Ziua: imaginea e redusă și centrată pe același loc ca logo-ul din tema de noapte.
+     Procentele se raportează la bannerul de 100% lățime, deci poziția se păstrează la orice dimensiune. */
+  .hero__media picture.theme-light img {
+    position: absolute;
+    top: 50%;
+    left: 13.2%;
+    width: 86%;
+    height: auto;
+    transform: translateY(-48%);
+  }
+
+  [data-theme="night"] .hero__media img {
+    object-position: 50% 40%;
+  }
+
+  .hero__media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(90deg, var(--color-hero-scrim) 0%, transparent 60%);
+    pointer-events: none;
+  }
+
+  .hero__content {
+    justify-content: center;
+    max-width: 52%;
+    padding: calc(var(--header-h) + clamp(2rem, 4vw, 3.5rem)) clamp(2rem, 6vw, 6rem) clamp(2rem, 4vw, 3.5rem);
+  }
+
+  .hero__title {
+    font-size: clamp(2rem, 3.6vw, 3.2rem);
+  }
+}
+
+/* ---------- Despre companie ---------- */
+
+.about__grid {
+  display: grid;
+  gap: var(--space-7);
+  align-items: center;
+}
+
+@media (min-width: 960px) {
+  .about__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.about__media {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.about__title {
+  margin-top: var(--space-3);
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+}
+
+.about__text {
+  margin-top: var(--space-4);
+  color: var(--color-text-muted);
+}
+
+.feature-list {
+  display: grid;
+  gap: var(--space-5);
+  margin-top: var(--space-6);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 560px) {
+  .feature-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.feature {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  font-weight: 500;
+}
+
+.feature .icon {
+  width: 2rem;
+  height: 2rem;
+  color: var(--color-icon);
+}
+
+/* ---------- Servicii ---------- */
+
+.service-card {
+  transition: transform 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgb(12 35 64 / 0.14);
+}
+
+.service-card__media {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.service-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.service-card__body {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-5);
+}
+
+/* Iconița se suprapune peste marginea fotografiei, ca în machetă. */
+.service-card__body .card__icon {
+  position: absolute;
+  top: -26px;
+  left: var(--space-5);
+  box-shadow: 0 8px 18px rgb(0 0 0 / 0.2);
+}
+
+.service-card__body h3 {
+  margin-top: var(--space-5);
+  font-size: 1.5rem;
+}
+
+.service-card__body p {
+  color: var(--color-text-muted);
+}
+
+/* ---------- Proiecte reprezentative ---------- */
+
+.projects-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.projects-header .section-header {
+  margin-bottom: 0;
+}
+
+.projects-all {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.projects-all .icon {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.project-card {
+  position: relative;
+  min-height: 260px;
+  color: #ffffff;
+  background: #0c2340;
+  text-decoration: none;
+}
+
+.project-card__overlay {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  background: linear-gradient(to top, rgb(7 26 49 / 0.92), rgb(7 26 49 / 0));
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.project-card__overlay .icon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.project-card__media {
+  position: absolute;
+  inset: 0;
+}
+
+.project-card__title {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  white-space: nowrap;
+}
+
+.project-card__overlay .icon--arrow {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+/* ---------- Autorizații și certificări ---------- */
+
+.certs__grid {
+  display: grid;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+@media (min-width: 960px) {
+  .certs__grid {
+    grid-template-columns: 1fr 1.6fr;
+    gap: var(--space-7);
+  }
+}
+
+.certs__title {
+  margin-top: var(--space-3);
+  font-size: clamp(1.6rem, 2.8vw, 2.2rem);
+}
+
+.certs__text {
+  margin-top: var(--space-4);
+  color: var(--color-text-muted);
+}
+
+.cert-list {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 720px) {
+  .cert-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.cert-list > li {
+  display: flex;
+}
+
+.cert-card {
+  flex: 1;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-6) var(--space-5);
+  text-align: center;
+  box-shadow: none;
+  color: inherit;
+  text-decoration: none;
+}
+
+.cert-card:hover h3 {
+  text-decoration: underline;
+}
+
+.cert-card .card__icon {
+  width: 56px;
+  height: 56px;
+  background: transparent;
+  color: var(--color-icon);
+}
+
+.cert-card .card__icon .icon {
+  width: 2.2rem;
+  height: 2.2rem;
+}
+
+.cert-card h3 {
+  font-size: 1.1rem;
+}
+
+.cert-card p {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+/* ---------- CTA ---------- */
+
+/* Bannerul CTA este întotdeauna închis la culoare, indiferent de temă, deci textul are culori fixe. */
+.cta {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: #ffffff;
+  padding-block: var(--space-6);
+}
+
+/* Bannerul este un card rotunjit, cu lățimea containerului, lăsând margini în jurul lui. */
+.cta__bg {
+  position: absolute;
+  top: var(--space-6);
+  bottom: var(--space-6);
+  left: 50%;
+  width: calc(100% - 2 * var(--space-4));
+  transform: translateX(-50%);
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  background: #0c2340;
+  z-index: -2;
+}
+
+.cta__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cta::after {
+  content: "";
+  position: absolute;
+  top: var(--space-6);
+  bottom: var(--space-6);
+  left: 50%;
+  width: calc(100% - 2 * var(--space-4));
+  transform: translateX(-50%);
+  border-radius: var(--radius-xl);
+  z-index: -1;
+  background: linear-gradient(90deg, rgb(7 26 49 / 0.96) 35%, rgb(7 26 49 / 0.55));
+}
+
+.cta__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+  width: calc(100% - 2 * var(--space-4));
+  max-width: none;
+  padding-block: var(--space-8);
+  padding-inline: var(--space-6);
+}
+
+.cta__content {
+  display: flex;
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4) var(--space-8);
+  min-width: 0;
+}
+
+/* Bara galbenă verticală din fața titlului, ca în machetă. */
+.cta__title {
+  position: relative;
+  margin: 0;
+  padding-left: var(--space-4);
+  color: #ffffff;
+  font-size: clamp(1.9rem, 3.4vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.cta__title::before {
+  content: "";
+  position: absolute;
+  top: 10%;
+  bottom: 10%;
+  left: 0;
+  width: 5px;
+  border-radius: 3px;
+  background: var(--color-accent);
+}
+
+.cta__text {
+  margin: 0;
+  max-width: 40ch;
+  color: rgb(255 255 255 / 0.85);
+}
+
+/* ---------- Varianta de mobil (sub 720px), după machetă ---------- */
+
+/* Regulile sunt limitate la pagina Acasă (.page-home).
+   Se aplică pe telefon în portret și în landscape (ecran scurt, lățime sub 960px). */
+@media (max-width: 719px), (max-height: 500px) and (max-width: 960px) {
+  /* Antet: comutatorul de temă în stânga, logo centrat, meniul în dreapta. */
+  /* Antetul derulat rămâne opac, ca textul de sub el să nu se vadă. */
+  .page-home .site-header.is-scrolled {
+    background: var(--color-surface);
+  }
+
+  .page-home .site-header .brand {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .page-home .site-header .brand__mark {
+    height: 36px;
+    transform: none;
+  }
+
+  .page-home .site-header .brand__name {
+    font-size: 1.15rem;
+    transform: none;
+  }
+
+  .page-home .site-header__actions .btn {
+    display: none;
+  }
+
+  .page-home .theme-toggle {
+    position: static;
+    box-shadow: none;
+  }
+
+  .page-home .back-to-top {
+    bottom: var(--space-5);
+  }
+
+  /* Hero: text aliniat la stânga, bannerul rămâne ca fundal discret. */
+  .page-home .hero {
+    padding-block: calc(var(--header-h) + 1rem) 2.5rem;
+  }
+
+  .page-home .hero__media {
+    position: relative;
+    overflow: hidden;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+  }
+
+  .page-home .hero__media picture {
+    position: absolute;
+    inset: 0;
+    opacity: 0.2;
+    pointer-events: none;
+  }
+
+  .page-home .hero__media picture img {
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .page-home .hero__content {
+    align-items: flex-start;
+    padding: 0.5rem 0 0;
+    text-align: left;
+  }
+
+  .page-home .eyebrow {
+    justify-content: flex-start;
+  }
+
+  .page-home .hero__title {
+    font-size: 2rem;
+  }
+
+  .page-home .hero__lead {
+    max-width: 32ch;
+  }
+
+  /* Servicii: trei benzi cu fotografie de fundal, ca în machetă. */
+  .page-home .service-card {
+    position: relative;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 44px 1fr 36px;
+    column-gap: var(--space-4);
+    align-items: center;
+    min-height: 132px;
+    padding: var(--space-4) var(--space-5);
+    border: 0;
+    border-radius: var(--radius-xl);
+    background: #0c2340;
+    color: #ffffff;
+  }
+
+  .page-home .service-card__media {
+    position: absolute;
+    inset: 0;
+    aspect-ratio: auto;
+  }
+
+  .page-home .service-card__media picture {
+    height: 100%;
+  }
+
+  .page-home .service-card__media img {
+    height: 100%;
+  }
+
+  .page-home .service-card__media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgb(12 35 64 / 0.94) 30%, rgb(12 35 64 / 0.35) 100%);
+  }
+
+  .page-home .service-card__body {
+    display: contents;
+  }
+
+  .page-home .service-card__body > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  .page-home .service-card__body .card__icon {
+    position: relative;
+    top: auto;
+    left: auto;
+    grid-column: 1;
+    grid-row: 1 / 3;
+    width: 44px;
+    height: 44px;
+    border-radius: 0;
+    background: transparent;
+    color: var(--color-accent);
+    box-shadow: none;
+  }
+
+  .page-home .service-card__body .card__icon::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: -10px;
+    bottom: 0;
+    width: 1px;
+    background: rgb(255 255 255 / 0.35);
+  }
+
+  .page-home .service-card__body .card__icon .icon {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .page-home .service-card__body h3 {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+    font-size: 1.2rem;
+    color: #ffffff;
+  }
+
+  .page-home .service-card__body p {
+    grid-column: 2;
+    grid-row: 2;
+    margin: 0.2rem 0 0;
+    font-size: 0.9rem;
+    color: rgb(255 255 255 / 0.9);
+  }
+
+  .page-home .service-card__body .link-arrow {
+    grid-column: 3;
+    grid-row: 1 / 3;
+    justify-self: end;
+    width: 36px;
+    height: 36px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    font-size: 0;
+    border: 1px solid rgb(255 255 255 / 0.4);
+    border-radius: 999px;
+    background: rgb(255 255 255 / 0.12);
+    color: #ffffff;
+  }
+
+  /* Despre companie: fără fotografia de înlocuit, lista pe o singură coloană. */
+  .page-home .about__media {
+    display: none;
+  }
+
+  .page-home .about__title {
+    font-size: 1.7rem;
+  }
+
+  .page-home .feature-list {
+    gap: var(--space-4);
+  }
+
+  /* Portofoliu: derulare orizontală pe cartele. */
+  .page-home .projects-header + .card-grid {
+    display: flex;
+    gap: var(--space-4);
+    margin-inline: calc(-1 * var(--gutter));
+    padding: 0 var(--gutter) var(--space-3);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+
+  .page-home .projects-header + .card-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .page-home .project-card {
+    flex: 0 0 72%;
+    min-height: 210px;
+    scroll-snap-align: start;
+  }
+
+  /* Autorizații: trei coloane simple, fără carduri. */
+  .page-home .cert-list {
+    gap: var(--space-3);
+  }
+
+  .page-home .cert-card {
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+
+  .page-home .cert-card .card__icon {
+    width: 52px;
+    height: 52px;
+    margin-inline: auto;
+  }
+
+  .page-home .cert-card .card__icon .icon {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .page-home .cert-card h3 {
+    font-size: 0.95rem;
+  }
+
+  .page-home .cert-card p {
+    font-size: 0.8rem;
+  }
+
+  /* CTA: text și două butoane, unul pentru formular și unul pentru apel. */
+  .page-home .cta__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+    padding-block: var(--space-6);
+    padding-inline: var(--space-5);
+  }
+
+  .page-home .cta__content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+  }
+
+  .page-home .cta__title {
+    font-size: 1.9rem;
+  }
+
+  .page-home .cta__inner > .btn {
+    justify-content: center;
+  }
+
+  .page-home .cta__call {
+    display: inline-flex;
+    border-color: rgb(255 255 255 / 0.6);
+    background: transparent;
+    color: #ffffff;
+  }
+}
+
+.cta__call {
+  display: none;
+}
+
+/* ---------- Reveal la derulare ---------- */
+
+/* Clasa .js este pusă de main.js; fără JavaScript conținutul rămâne vizibil. */
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-reveal]:not(.is-visible) {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  .js [data-reveal] {
+    transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
+  }
+}

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ro" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portofoliu | YCE Concept</title>
+  <meta name="description" content="Lucrări realizate de YCE Concept în sectoare comercial, industrial și rezidențial.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0c2340">
+  <link rel="icon" href="assets/img/favicon-64.png" type="image/png" sizes="64x64">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+
+  <script>
+    /* Aplicăm tema salvată înainte de randare, ca să nu apară un fulger alb/negru la încărcare. */
+    (function () {
+      try {
+        var saved = localStorage.getItem('yce-theme');
+        if (saved === 'light' || saved === 'night') {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (e) { /* localStorage indisponibil: rămâne tema implicită */ }
+    })();
+  </script>
+  <button type="button" class="back-to-top" data-back-to-top aria-label="Mergi sus" tabindex="-1">
+    <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-up"/></svg>
+  </button>
+  <script defer src="assets/js/icons.js"></script>
+  <script defer src="assets/js/config.js"></script>
+  <script defer src="assets/js/modules/theme.js"></script>
+  <script defer src="assets/js/modules/nav.js"></script>
+  <script defer src="assets/js/modules/back-to-top.js"></script>
+  <script defer src="assets/js/modules/reveal.js"></script>
+  <script defer src="assets/js/modules/contact-form.js"></script>
+  <script defer src="assets/js/modules/phone-chooser.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Sări la conținut</a>
+
+  <!-- ============ ANTET ============ -->
+  <header class="site-header is-scrolled" data-header data-header-solid>
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="YCE Concept, pagina de start">
+        <picture>
+          <source type="image/avif" srcset="assets/img/logo-mark-120.avif 1x, assets/img/logo-mark-240.avif 2x">
+          <img class="brand__mark" src="assets/img/logo-mark-120.webp" srcset="assets/img/logo-mark-120.webp 1x, assets/img/logo-mark-240.webp 2x" width="139" height="120" alt="">
+        </picture>
+        <span class="brand__name">YCE <span>CONCEPT</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Principal" data-nav>
+        <ul class="site-nav__list">
+          <li><a href="index.html">Acasă</a></li>
+          <li><a href="servicii.html">Servicii</a></li>
+          <li><a href="portofoliu.html" aria-current="page">Portofoliu</a></li>
+          <li><a href="autorizatii.html">Autorizații</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Activează tema night">
+          <svg class="icon icon--moon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-moon"/></svg>
+          <svg class="icon icon--sun" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-sun"/></svg>
+        </button>
+        <a class="btn btn--primary btn--sm" href="contact.html#formular">
+          Contactează-ne
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-up-right"/></svg>
+        </a>
+      </div>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-menu"/></svg>
+        <span class="visually-hidden">Deschide meniul</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ TITLU ============ -->
+    <section class="page-hero" aria-labelledby="portfolio-title">
+      <div class="container">
+        <p class="eyebrow">Portofoliu</p>
+        <h1 id="portfolio-title">Portofoliu</h1>
+      </div>
+    </section>
+
+    <!-- ============ STARE ============ -->
+    <section class="unavailable" aria-label="Stare pagină">
+      <div class="container unavailable__content">
+        <p class="unavailable__label">Momentan indisponibil</p>
+        <p>Această pagină este în curs de pregătire. Între timp, poți consulta lucrările noastre pe pagina de start sau ne poți scrie direct.</p>
+        <div class="unavailable__actions">
+          <a class="btn btn--secondary" href="index.html">Pagina de start</a>
+          <a class="btn btn--primary" href="contact.html#formular">Contactează-ne</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ SUBSOL ============ -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <a class="brand" href="index.html" aria-label="YCE Concept, pagina de start">
+        <picture>
+          <source type="image/avif" srcset="assets/img/logo-mark-120.avif 1x, assets/img/logo-mark-240.avif 2x">
+          <img class="brand__mark" src="assets/img/logo-mark-120.webp" srcset="assets/img/logo-mark-120.webp 1x, assets/img/logo-mark-240.webp 2x" width="139" height="120" alt="">
+        </picture>
+        <span class="brand__name">YCE <span>CONCEPT</span></span>
+      </a>
+
+      <ul class="contact-list">
+        <li>
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-phone"/></svg>
+          <a href="tel:+40720781667">0720 781 667</a>
+        </li>
+        <li>
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-mail"/></svg>
+          <a class="stretched-link" href="mailto:office@yce-concept.ro">office@yce-concept.ro</a>
+        </li>
+        <li>
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-pin"/></svg>
+          <a class="stretched-link" href="https://maps.app.goo.gl/u7gypx7k59neQYYB7" target="_blank" rel="noopener">Timișoara, România</a>
+        </li>
+      </ul>
+
+    </div>
+
+    <div class="container">
+      <p class="site-footer__copy">© 2026 YCE Concept. Toate drepturile rezervate.</p>
+    </div>
+  </footer>
+</body>
+</html>

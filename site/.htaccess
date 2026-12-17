@@ -1,0 +1,33 @@
+# YCE Concept, configurare Apache (cPanel)
+
+# Codificare și tipuri MIME
+AddDefaultCharset UTF-8
+AddType image/avif .avif
+AddType image/webp .webp
+AddType font/woff2 .woff2
+AddType image/svg+xml .svg
+AddType text/javascript .js
+
+# Compresie
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript image/svg+xml
+</IfModule>
+
+# Antete de securitate și cache
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+
+  # HTML se reverifică mereu, pentru ca modificările să apară imediat
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+
+  # Resursele statice se păstrează o lună în cache
+  <FilesMatch "\.(css|js|svg|webp|avif|png|jpg|woff2)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
+
+# Fără listarea directoarelor
+Options -Indexes
