@@ -123,6 +123,7 @@
 .about__head {
   display: grid;
   gap: var(--space-4);
+  margin-top: var(--space-3);
   align-items: start;
 }
 
@@ -139,7 +140,7 @@
 }
 
 .about__title {
-  margin-top: var(--space-3);
+  margin: 0;
   font-size: clamp(1.8rem, 3.2vw, 2.6rem);
 }
 

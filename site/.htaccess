@@ -33,5 +33,12 @@ AddType text/javascript .js
 # Fără listarea directoarelor
 Options -Indexes
 
+# Redirecționare 301 către varianta canonică www (https)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} !^www\.yce-concept\.ro$ [NC]
+  RewriteRule ^ https://www.yce-concept.ro%{REQUEST_URI} [R=301,L]
+</IfModule>
+
 # Pagină personalizată pentru erori 404
 ErrorDocument 404 /404.html
