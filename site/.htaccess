@@ -24,8 +24,13 @@ AddType text/javascript .js
     Header set Cache-Control "no-cache"
   </FilesMatch>
 
-  # Resursele statice se păstrează o lună în cache
-  <FilesMatch "\.(css|js|svg|webp|avif|png|jpg|woff2)$">
+  # CSS și JS se păstrează o zi în cache, ca modificările să ajungă rapid la vizitatori
+  <FilesMatch "\.(css|js)$">
+    Header set Cache-Control "public, max-age=86400"
+  </FilesMatch>
+
+  # Imaginile și fonturile se păstrează o lună în cache
+  <FilesMatch "\.(svg|webp|avif|png|jpg|woff2)$">
     Header set Cache-Control "public, max-age=2592000"
   </FilesMatch>
 </IfModule>
