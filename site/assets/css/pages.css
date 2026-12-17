@@ -1,5 +1,16 @@
 /* Pagini interne: contact și politica de confidențialitate. */
 
+.page-services {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.page-services main {
+  flex: 1;
+}
+
 .page-hero {
   padding-top: calc(var(--header-h) + var(--section-y) * 0.5);
   padding-bottom: var(--space-6);

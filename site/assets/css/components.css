@@ -263,6 +263,16 @@
   }
 }
 
+@media (min-width: 720px) and (max-width: 959px) {
+  .site-header__actions {
+    margin-left: auto;
+  }
+
+  .nav-toggle {
+    margin-left: 0;
+  }
+}
+
 /* ---------- Butoane și linkuri ---------- */
 
 .btn {
@@ -513,6 +523,31 @@
   display: flex;
   align-items: center;
   gap: var(--space-2);
+}
+
+@media (max-width: 959px) {
+  .site-footer .brand {
+    justify-self: center;
+  }
+
+  .site-footer__grid .contact-list {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-3);
+  }
+
+  .site-footer__grid .contact-list li {
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    gap: var(--space-2);
+    text-align: center;
+  }
+
+  .site-footer__grid .contact-list a {
+    overflow-wrap: anywhere;
+  }
 }
 
 /* Makes the whole parent (li or card, which must be position: relative) clickable through its link */
