@@ -4,7 +4,7 @@
  * Cheia publică nu este secretă, dar nu adăuga aici parole sau chei private.
  */
 const EMAILJS = {
-  serviceId: 'REPLACE_WITH_SERVICE_ID',
-  templateId: 'REPLACE_WITH_TEMPLATE_ID',
-  publicKey: 'REPLACE_WITH_PUBLIC_KEY',
+  serviceId: 'service_bbid6ao',
+  templateId: 'template_93tdvjl',
+  publicKey: 'BprpGS5zQq0IYbe9W',
 };

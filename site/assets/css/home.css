@@ -120,23 +120,22 @@
 
 /* ---------- Despre companie ---------- */
 
-.about__grid {
+.about__head {
   display: grid;
-  gap: var(--space-7);
-  align-items: center;
+  gap: var(--space-4);
+  align-items: start;
 }
 
 @media (min-width: 960px) {
-  .about__grid {
+  .about__head {
     grid-template-columns: 1fr 1fr;
+    gap: var(--space-7);
   }
-}
 
-.about__media {
-  aspect-ratio: 4 / 3;
-  overflow: hidden;
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-card);
+  .about__head > .about__text {
+    padding-left: var(--space-7);
+    border-left: 1px solid var(--color-border);
+  }
 }
 
 .about__title {
@@ -145,7 +144,6 @@
 }
 
 .about__text {
-  margin-top: var(--space-4);
   color: var(--color-text-muted);
 }
 
@@ -159,6 +157,18 @@
 @media (min-width: 560px) {
   .feature-list {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 960px) {
+  .feature-list {
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: var(--space-7);
+  }
+
+  .feature-list .feature + .feature {
+    padding-left: var(--space-4);
+    border-left: 1px solid var(--color-border);
   }
 }
 
@@ -658,11 +668,7 @@
     color: #ffffff;
   }
 
-  /* Despre companie: fără fotografia de înlocuit, lista pe o singură coloană. */
-  .page-home .about__media {
-    display: none;
-  }
-
+  /* Despre companie: fără fotografie, lista rămâne pe o coloană pe mobil. */
   .page-home .about__title {
     font-size: 1.7rem;
   }

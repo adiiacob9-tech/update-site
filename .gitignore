@@ -1,0 +1,7 @@
+.DS_Store
+site.zip
+poze site/
+varianta light/
+varianta night/
+node_modules/
+.env

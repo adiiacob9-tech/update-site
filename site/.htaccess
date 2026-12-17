@@ -17,6 +17,7 @@ AddType text/javascript .js
 <IfModule mod_headers.c>
   Header set X-Content-Type-Options "nosniff"
   Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set X-Frame-Options "SAMEORIGIN"
 
   # HTML se reverifică mereu, pentru ca modificările să apară imediat
   <FilesMatch "\.html$">
@@ -31,3 +32,6 @@ AddType text/javascript .js
 
 # Fără listarea directoarelor
 Options -Indexes
+
+# Pagină personalizată pentru erori 404
+ErrorDocument 404 /404.html

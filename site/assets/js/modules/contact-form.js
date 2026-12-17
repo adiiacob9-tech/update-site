@@ -8,7 +8,7 @@ const MESSAGES = {
 };
 
 const FIELD_MESSAGES = {
-  email: 'Adresa trebuie să fie de forma nume@domeniu.extensie (ex. adi@yahoo.com, off@shop.ro).',
+  email: 'Adresa trebuie să fie de forma nume@domeniu.extensie (ex. nume@exemplu.ro).',
   phone: 'Introdu un număr valid, format din 10 cifre (ex. 0720 781 667).',
   consent: 'Bifează caseta pentru a trimite mesajul.',
 };
